@@ -1,5 +1,5 @@
 package com.example.taller3.components
-
+//A
 import android.util.Log
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
